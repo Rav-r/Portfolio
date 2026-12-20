@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="description" content="Raghav Bansal — computer science graduate interested in systems, data and software engineering." />
+  <title>Raghav Bansal — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.dataset.theme=localStorage.getItem('theme')||'light';</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+</head>
+<body x-data="themeSwitcher" x-init="init()">
+  <header class="site-header"><a class="brand" href="index.html"><span class="brand-photo"><img src="public/images/raghav-bansal.png" alt="" /></span><span>Raghav Bansal</span></a><nav aria-label="Portfolio pages"><a class="active" href="index.html">Overview</a><a href="skills.html">Skills</a><a href="projects.html">Projects</a><a href="recognition.html">Recognition</a><a href="approach.html">People</a><a href="hobbies.html">Hobbies</a><a href="languages.html">Languages</a><a href="contact.html">Contact</a><a href="guestbook.html">Guestbook</a></nav><div class="header-actions"><a class="header-resume" href="public/docs/raghav-bansal-resume.pdf" target="_blank" rel="noreferrer">Resume ↗</a><button class="theme-toggle" type="button" x-on:click="toggle()" x-bind:aria-label="dark ? 'Switch to light theme' : 'Switch to dark theme'"><span aria-hidden="true">◐</span><span x-text="dark ? 'Light' : 'Dark'">Dark</span></button></div></header>
+  <main class="page-wrap">
+    <div class="page-meta"><span>PORTFOLIO / 07</span><span>BHIWANI, INDIA · <span data-ist-clock>--:-- IST</span></span></div>
+    <section class="home-hero"><div class="home-copy"><p class="eyebrow"><span class="availability"></span> COMPUTER SCIENCE · 2026</p><h1>Raghav<br /><span>Bansal.</span></h1><p class="home-lede">I work across software, data and Linux systems, and I like getting to the logic underneath a problem.</p><p class="home-support">Computer science graduate looking for engineering work where careful thinking, clear communication and a willingness to learn matter.</p><div class="home-links"><a class="button-primary" href="projects.html">Explore projects <span>↗</span></a><a class="quiet-link" href="contact.html">Get in touch <span>↗</span></a></div><div class="home-facts"><div><span>EDUCATION</span><b>B.Tech, Computer Science</b></div><div><span>LOCATION</span><b>Bhiwani, India</b></div></div></div><aside class="home-summary"><div class="summary-head"><span class="section-label">AT A GLANCE</span><span class="summary-index">01—04</span></div><a class="summary-row" href="skills.html#path-systems"><span>01</span><div><b>Systems</b><small>Linux · Operating systems · XMonad</small></div><i>↗</i></a><a class="summary-row" href="skills.html#path-problem"><span>02</span><div><b>Programming</b><small>Java · Python · Haskell</small></div><i>↗</i></a><a class="summary-row" href="skills.html#path-data-analysis"><span>03</span><div><b>Data</b><small>SQL · NumPy · Pandas</small></div><i>↗</i></a><a class="summary-row" href="skills.html#path-record"><span>04</span><div><b>Tools & records</b><small>Git · GitHub · NeoVim · Obsidian</small></div><i>↗</i></a></aside></section>
+    <section class="home-bottom"><div class="home-note"><span class="section-label">A WORKING PRINCIPLE</span><p>Understand the system.<br />Make the next step clearer.</p></div><div class="home-index"><span class="section-label">BROWSE THE PORTFOLIO</span><div class="index-links"><a href="skills.html"><span>01</span>Technical skills <b>↗</b></a><a href="projects.html"><span>02</span>Projects <b>↗</b></a><a href="recognition.html"><span>03</span>Recognition & credentials <b>↗</b></a><a href="approach.html"><span>04</span>People & communication <b>↗</b></a><a href="hobbies.html"><span>05</span>Outside work <b>↗</b></a><a href="languages.html"><span>06</span>Languages <b>↗</b></a><a href="guestbook.html"><span>07</span>Guestbook <b>↗</b></a></div></div></section>
+    <section class="resume-strip"><div><span class="section-label">A QUICK REFERENCE</span><h2>Need the full résumé?</h2></div><a class="button-outline" href="public/docs/raghav-bansal-resume.pdf" target="_blank" rel="noreferrer">View / download PDF <span>↗</span></a></section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="index.html"><span class="brand-photo"><img src="public/images/raghav-bansal.png" alt="" /></span><span>Raghav Bansal</span></a><span>Computer Science · Bhiwani, India</span><a href="contact.html">Contact ↗</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
